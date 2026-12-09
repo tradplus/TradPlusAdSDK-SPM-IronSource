@@ -16,11 +16,11 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git",
-            .exact("15.18.0")
+            .exact("15.19.0")
         ),
         .package(
             url: "https://github.com/ironsource-mobile/LevelPlay-Swift-Package.git",
-            .exact("9.7.0")
+            .exact("9.8.0")
         ),
     ],
     targets: [
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPIronSourceAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-IronSource/releases/download/15.18.0/TPIronSourceAdapter-15.18.0.xcframework.zip",
-            checksum: "2f076fd9fbc76de128e94d2b6311988805921f36780d378095eea35b36e4ea9a"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-IronSource/releases/download/15.19.0/TPIronSourceAdapter-15.19.0.xcframework.zip",
+            checksum: "787c1add09ad9c16fd1624257f4959e9e0a06965c6e6667735ca316c4bb3e655"
         ),
     ]
 )
